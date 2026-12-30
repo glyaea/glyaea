@@ -1,3 +1,1 @@
-👋
-
-<a href="https://glyaea.bearblog.dev"><kbd>blog</kbd></a>
+<a href="https://glyaea.bearblog.dev"><kbd>Blog</kbd></a>
